@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Attic — a point and click adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="topbar">
+    <span class="game-title">THE CLOCKMAKER'S ATTIC</span>
+    <span class="clock-readout">🕰 <b id="clock-face">11:47</b> — midnight is coming</span>
+  </div>
+
+  <div id="tooltip" class="hidden"></div>
+
+  <div id="dialogue" class="hidden">
+    <div id="dialogue-text"></div>
+  </div>
+
+  <div id="inventory-bar">
+    <span class="inv-label">POCKETS</span>
+    <div id="inventory"></div>
+  </div>
+
+  <div id="title-screen" class="overlay">
+    <h1>THE CLOCKMAKER'S<br>ATTIC</h1>
+    <p class="tagline">Eleven forty-seven. Thirteen minutes to midnight — and the Great Clock is asleep.</p>
+    <p class="brief">Mira's grandfather wound the Great Clock every night for sixty years. Tonight it has stopped,
+      and the moon has gone quiet. Click to walk. Click what looks usable. Ask the cat — he remembers everything.
+      Oil the drawer, find the brass key, and wind the clock before midnight.</p>
+    <div class="controls">
+      <span><b>Click</b> walk &amp; use</span>
+      <span><b>Hover</b> see what answers</span>
+      <span><b>Pockets</b> click an object to hold it</span>
+    </div>
+    <button id="start-btn">OPEN THE ATTIC DOOR</button>
+  </div>
+
+  <div id="end-screen" class="overlay hidden">
+    <h1>THE CLOCK LIVES AGAIN</h1>
+    <div id="end-stats"></div>
+    <button id="again-btn">PLAY AGAIN</button>
+  </div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
